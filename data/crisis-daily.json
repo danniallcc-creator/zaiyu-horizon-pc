@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "collectionStartedAt": "2026-12-04T01:14:25.418Z",
-  "generatedAt": "2026-12-04T01:14:26.990Z",
+  "collectionStartedAt": "2026-12-05T08:03:59.659Z",
+  "generatedAt": "2026-12-05T08:04:01.380Z",
   "metrics": {
     "DGS2": {
       "frequency": "daily",
@@ -13,9 +13,9 @@
       "kind": "observed",
       "maxAgeDays": 7,
       "value": 4.86,
-      "observationDate": "2026-12-02",
-      "periodEnd": "2026-12-02",
-      "fetchedAt": "2026-12-04T01:14:25.525Z",
+      "observationDate": "2026-12-03",
+      "periodEnd": "2026-12-03",
+      "fetchedAt": "2026-12-05T08:03:59.897Z",
       "status": "ok"
     },
     "DGS5": {
@@ -27,10 +27,10 @@
       },
       "kind": "observed",
       "maxAgeDays": 7,
-      "value": 4.91,
-      "observationDate": "2026-12-02",
-      "periodEnd": "2026-12-02",
-      "fetchedAt": "2026-12-04T01:14:25.696Z",
+      "value": 4.92,
+      "observationDate": "2026-12-03",
+      "periodEnd": "2026-12-03",
+      "fetchedAt": "2026-12-05T08:04:00.002Z",
       "status": "ok"
     },
     "DGS10": {
@@ -42,10 +42,10 @@
       },
       "kind": "observed",
       "maxAgeDays": 7,
-      "value": 5.07,
-      "observationDate": "2026-12-02",
-      "periodEnd": "2026-12-02",
-      "fetchedAt": "2026-12-04T01:14:25.559Z",
+      "value": 5.08,
+      "observationDate": "2026-12-03",
+      "periodEnd": "2026-12-03",
+      "fetchedAt": "2026-12-05T08:03:59.858Z",
       "status": "ok"
     },
     "DGS30": {
@@ -58,9 +58,9 @@
       "kind": "observed",
       "maxAgeDays": 7,
       "value": 5.42,
-      "observationDate": "2026-12-02",
-      "periodEnd": "2026-12-02",
-      "fetchedAt": "2026-12-04T01:14:25.767Z",
+      "observationDate": "2026-12-03",
+      "periodEnd": "2026-12-03",
+      "fetchedAt": "2026-12-05T08:03:59.978Z",
       "status": "ok"
     },
     "T10Y2Y": {
@@ -73,9 +73,9 @@
       "kind": "observed",
       "maxAgeDays": 7,
       "value": 0.22,
-      "observationDate": "2026-12-03",
-      "periodEnd": "2026-12-03",
-      "fetchedAt": "2026-12-04T01:14:25.854Z",
+      "observationDate": "2026-12-04",
+      "periodEnd": "2026-12-04",
+      "fetchedAt": "2026-12-05T08:03:59.957Z",
       "status": "ok"
     },
     "VIXCLS": {
@@ -87,10 +87,10 @@
       },
       "kind": "observed",
       "maxAgeDays": 7,
-      "value": 18.38,
-      "observationDate": "2026-12-02",
-      "periodEnd": "2026-12-02",
-      "fetchedAt": "2026-12-04T01:14:25.827Z",
+      "value": 18.46,
+      "observationDate": "2026-12-03",
+      "periodEnd": "2026-12-03",
+      "fetchedAt": "2026-12-05T08:04:00.019Z",
       "status": "ok"
     },
     "UNRATE": {
@@ -102,10 +102,10 @@
       },
       "kind": "observed",
       "maxAgeDays": 75,
-      "value": 4.1,
-      "observationDate": "2026-10-01",
-      "periodEnd": "2026-10-31",
-      "fetchedAt": "2026-12-04T01:14:25.939Z",
+      "value": 4,
+      "observationDate": "2026-11-01",
+      "periodEnd": "2026-11-30",
+      "fetchedAt": "2026-12-05T08:04:00.075Z",
       "status": "ok"
     },
     "UMCSENT": {
@@ -120,7 +120,7 @@
       "value": 48,
       "observationDate": "2026-10-01",
       "periodEnd": "2026-10-31",
-      "fetchedAt": "2026-12-04T01:14:25.992Z",
+      "fetchedAt": "2026-12-05T08:04:00.786Z",
       "status": "ok"
     },
     "DCCLACBS": {
@@ -135,7 +135,7 @@
       "value": 2.83,
       "observationDate": "2026-07-01",
       "periodEnd": "2026-09-30",
-      "fetchedAt": "2026-12-04T01:14:26.163Z",
+      "fetchedAt": "2026-12-05T08:04:00.734Z",
       "status": "ok"
     },
     "BAMLH0A0HYM2": {
@@ -148,9 +148,9 @@
       "kind": "observed",
       "maxAgeDays": 7,
       "value": 3.48,
-      "observationDate": "2026-12-02",
-      "periodEnd": "2026-12-02",
-      "fetchedAt": "2026-12-04T01:14:26.085Z",
+      "observationDate": "2026-12-03",
+      "periodEnd": "2026-12-03",
+      "fetchedAt": "2026-12-05T08:04:00.056Z",
       "status": "ok"
     },
     "DFEDTARL": {
@@ -163,9 +163,9 @@
       "kind": "observed",
       "maxAgeDays": 7,
       "value": 3.75,
-      "observationDate": "2026-12-03",
-      "periodEnd": "2026-12-03",
-      "fetchedAt": "2026-12-04T01:14:26.207Z",
+      "observationDate": "2026-12-04",
+      "periodEnd": "2026-12-04",
+      "fetchedAt": "2026-12-05T08:04:00.810Z",
       "status": "ok"
     },
     "DFEDTARU": {
@@ -178,9 +178,9 @@
       "kind": "observed",
       "maxAgeDays": 7,
       "value": 4,
-      "observationDate": "2026-12-03",
-      "periodEnd": "2026-12-03",
-      "fetchedAt": "2026-12-04T01:14:26.469Z",
+      "observationDate": "2026-12-04",
+      "periodEnd": "2026-12-04",
+      "fetchedAt": "2026-12-05T08:04:00.733Z",
       "status": "ok"
     },
     "CPI_YOY": {
@@ -231,13 +231,13 @@
       "value": 3.26111744583808,
       "observationDate": "2026-10-01",
       "periodEnd": "2026-10-31",
-      "fetchedAt": "2026-12-04T01:14:26.208Z",
+      "fetchedAt": "2026-12-05T08:04:00.938Z",
       "status": "ok",
       "inputs": [
         {
           "value": 131.312,
           "observationDate": "2026-10-01",
-          "fetchedAt": "2026-12-04T01:14:26.208Z",
+          "fetchedAt": "2026-12-05T08:04:00.938Z",
           "source": {
             "name": "FRED PCEPILFE",
             "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE&cosd=2023-01-01"
@@ -246,7 +246,7 @@
         {
           "value": 127.165,
           "observationDate": "2025-10-01",
-          "fetchedAt": "2026-12-04T01:14:26.208Z",
+          "fetchedAt": "2026-12-05T08:04:00.938Z",
           "source": {
             "name": "FRED PCEPILFE",
             "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE&cosd=2023-01-01"
@@ -266,13 +266,13 @@
       "value": 2.0910553185537584,
       "observationDate": "2026-09-01",
       "periodEnd": "2026-09-30",
-      "fetchedAt": "2026-12-04T01:14:26.505Z",
+      "fetchedAt": "2026-12-05T08:04:01.023Z",
       "status": "ok",
       "inputs": [
         {
           "value": 335.754,
           "observationDate": "2026-09-01",
-          "fetchedAt": "2026-12-04T01:14:26.505Z",
+          "fetchedAt": "2026-12-05T08:04:01.023Z",
           "source": {
             "name": "FRED CSUSHPINSA",
             "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CSUSHPINSA&cosd=2023-01-01"
@@ -281,7 +281,7 @@
         {
           "value": 328.877,
           "observationDate": "2025-09-01",
-          "fetchedAt": "2026-12-04T01:14:26.505Z",
+          "fetchedAt": "2026-12-05T08:04:01.023Z",
           "source": {
             "name": "FRED CSUSHPINSA",
             "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CSUSHPINSA&cosd=2023-01-01"
@@ -301,13 +301,13 @@
       "value": 23.08144590447574,
       "observationDate": "2026-07-01",
       "periodEnd": "2026-09-30",
-      "fetchedAt": "2026-12-04T01:14:26.447Z",
+      "fetchedAt": "2026-12-05T08:04:01.002Z",
       "status": "ok",
       "inputs": [
         {
           "value": 4419.035,
           "observationDate": "2026-07-01",
-          "fetchedAt": "2026-12-04T01:14:26.447Z",
+          "fetchedAt": "2026-12-05T08:04:01.002Z",
           "source": {
             "name": "FRED CP / BEA all-US corporate profits (not S&P 500 earnings)",
             "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CP&cosd=2023-01-01"
@@ -316,7 +316,7 @@
         {
           "value": 3590.334,
           "observationDate": "2025-07-01",
-          "fetchedAt": "2026-12-04T01:14:26.447Z",
+          "fetchedAt": "2026-12-05T08:04:01.002Z",
           "source": {
             "name": "FRED CP / BEA all-US corporate profits (not S&P 500 earnings)",
             "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CP&cosd=2023-01-01"
@@ -336,13 +336,13 @@
       "value": 48.20977040527249,
       "observationDate": "2026-04-01",
       "periodEnd": "2026-06-30",
-      "fetchedAt": "2026-12-04T01:14:26.990Z",
+      "fetchedAt": "2026-12-05T08:04:01.240Z",
       "status": "ok",
       "inputs": [
         {
           "value": 15698562,
           "observationDate": "2026-04-01",
-          "fetchedAt": "2026-12-04T01:14:26.656Z",
+          "fetchedAt": "2026-12-05T08:04:01.153Z",
           "source": {
             "name": "FRED BCNSDODNS",
             "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BCNSDODNS&cosd=2023-01-01"
@@ -351,7 +351,7 @@
         {
           "value": 32563.03,
           "observationDate": "2026-04-01",
-          "fetchedAt": "2026-12-04T01:14:26.990Z",
+          "fetchedAt": "2026-12-05T08:04:01.240Z",
           "source": {
             "name": "FRED GDP",
             "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDP&cosd=2023-01-01"
@@ -432,10 +432,10 @@
       },
       "kind": "observed",
       "maxAgeDays": 7,
-      "value": 7405.97998046875,
-      "observationDate": "2026-12-03",
-      "periodEnd": "2026-12-03",
-      "fetchedAt": "2026-12-04T01:14:26.700Z",
+      "value": 7297.06982421875,
+      "observationDate": "2026-12-04",
+      "periodEnd": "2026-12-04",
+      "fetchedAt": "2026-12-05T08:04:01.147Z",
       "status": "ok",
       "closePolicy": "Exchange-local 16:00 close plus 30-minute margin; no inferred market calendar"
     },
@@ -448,26 +448,26 @@
       },
       "kind": "derived",
       "maxAgeDays": 7,
-      "value": 8.12091221506468,
-      "observationDate": "2026-12-03",
-      "periodEnd": "2026-12-03",
-      "fetchedAt": "2026-12-04T01:14:26.700Z",
+      "value": 6.415954504406418,
+      "observationDate": "2026-12-04",
+      "periodEnd": "2026-12-04",
+      "fetchedAt": "2026-12-05T08:04:01.147Z",
       "status": "ok",
       "closePolicy": "Exchange-local 16:00 close plus 30-minute margin; no inferred market calendar",
       "inputs": [
         {
-          "value": 7405.97998046875,
-          "observationDate": "2026-12-03",
-          "fetchedAt": "2026-12-04T01:14:26.700Z",
+          "value": 7297.06982421875,
+          "observationDate": "2026-12-04",
+          "fetchedAt": "2026-12-05T08:04:01.147Z",
           "source": {
             "name": "Yahoo Finance ^GSPC",
             "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=2y&interval=1d"
           }
         },
         {
-          "value": 6849.72021484375,
-          "observationDate": "2025-12-03",
-          "fetchedAt": "2026-12-04T01:14:26.700Z",
+          "value": 6857.1201171875,
+          "observationDate": "2025-12-04",
+          "fetchedAt": "2026-12-05T08:04:01.147Z",
           "source": {
             "name": "Yahoo Finance ^GSPC",
             "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=2y&interval=1d"
@@ -484,10 +484,10 @@
       },
       "kind": "observed",
       "maxAgeDays": 7,
-      "value": 24773.01953125,
-      "observationDate": "2026-12-03",
-      "periodEnd": "2026-12-03",
-      "fetchedAt": "2026-12-04T01:14:26.770Z",
+      "value": 24186.779296875,
+      "observationDate": "2026-12-04",
+      "periodEnd": "2026-12-04",
+      "fetchedAt": "2026-12-05T08:04:01.236Z",
       "status": "ok",
       "closePolicy": "Exchange-local 16:00 close plus 30-minute margin; no inferred market calendar"
     },
@@ -500,26 +500,26 @@
       },
       "kind": "derived",
       "maxAgeDays": 7,
-      "value": 5.623452865946388,
-      "observationDate": "2026-12-03",
-      "periodEnd": "2026-12-03",
-      "fetchedAt": "2026-12-04T01:14:26.770Z",
+      "value": 2.8999557277696653,
+      "observationDate": "2026-12-04",
+      "periodEnd": "2026-12-04",
+      "fetchedAt": "2026-12-05T08:04:01.236Z",
       "status": "ok",
       "closePolicy": "Exchange-local 16:00 close plus 30-minute margin; no inferred market calendar",
       "inputs": [
         {
-          "value": 24773.01953125,
-          "observationDate": "2026-12-03",
-          "fetchedAt": "2026-12-04T01:14:26.770Z",
+          "value": 24186.779296875,
+          "observationDate": "2026-12-04",
+          "fetchedAt": "2026-12-05T08:04:01.236Z",
           "source": {
             "name": "Yahoo Finance ^IXIC",
             "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?range=2y&interval=1d"
           }
         },
         {
-          "value": 23454.08984375,
-          "observationDate": "2025-12-03",
-          "fetchedAt": "2026-12-04T01:14:26.770Z",
+          "value": 23505.140625,
+          "observationDate": "2025-12-04",
+          "fetchedAt": "2026-12-05T08:04:01.236Z",
           "source": {
             "name": "Yahoo Finance ^IXIC",
             "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?range=2y&interval=1d"
@@ -536,10 +536,10 @@
       },
       "kind": "observed",
       "maxAgeDays": 7,
-      "value": 104.83999633789062,
-      "observationDate": "2026-12-02",
-      "periodEnd": "2026-12-02",
-      "fetchedAt": "2026-12-04T01:14:26.738Z",
+      "value": 104.9000015258789,
+      "observationDate": "2026-12-04",
+      "periodEnd": "2026-12-04",
+      "fetchedAt": "2026-12-05T08:04:01.195Z",
       "status": "ok",
       "closePolicy": "Prior complete exchange-local day only; futures/DXY intentionally delayed to exclude unfinished sessions"
     },
@@ -552,26 +552,26 @@
       },
       "kind": "derived",
       "maxAgeDays": 7,
-      "value": 5.5152935727419194,
-      "observationDate": "2026-12-02",
-      "periodEnd": "2026-12-02",
-      "fetchedAt": "2026-12-04T01:14:26.738Z",
+      "value": 5.970303858620896,
+      "observationDate": "2026-12-04",
+      "periodEnd": "2026-12-04",
+      "fetchedAt": "2026-12-05T08:04:01.195Z",
       "status": "ok",
       "closePolicy": "Prior complete exchange-local day only; futures/DXY intentionally delayed to exclude unfinished sessions",
       "inputs": [
         {
-          "value": 104.83999633789062,
-          "observationDate": "2026-12-02",
-          "fetchedAt": "2026-12-04T01:14:26.738Z",
+          "value": 104.9000015258789,
+          "observationDate": "2026-12-04",
+          "fetchedAt": "2026-12-05T08:04:01.195Z",
           "source": {
             "name": "Yahoo Finance DX-Y.NYB",
             "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=2y&interval=1d"
           }
         },
         {
-          "value": 99.36000061035156,
-          "observationDate": "2025-12-02",
-          "fetchedAt": "2026-12-04T01:14:26.738Z",
+          "value": 98.98999786376953,
+          "observationDate": "2025-12-04",
+          "fetchedAt": "2026-12-05T08:04:01.195Z",
           "source": {
             "name": "Yahoo Finance DX-Y.NYB",
             "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=2y&interval=1d"
@@ -588,10 +588,10 @@
       },
       "kind": "proxy",
       "maxAgeDays": 7,
-      "value": 3679.5,
-      "observationDate": "2026-12-02",
-      "periodEnd": "2026-12-02",
-      "fetchedAt": "2026-12-04T01:14:26.865Z",
+      "value": 3783.300048828125,
+      "observationDate": "2026-12-04",
+      "periodEnd": "2026-12-04",
+      "fetchedAt": "2026-12-05T08:04:01.276Z",
       "status": "ok",
       "closePolicy": "Prior complete exchange-local day only; futures/DXY intentionally delayed to exclude unfinished sessions"
     },
@@ -604,26 +604,26 @@
       },
       "kind": "derived",
       "maxAgeDays": 7,
-      "value": -12.824578983498524,
-      "observationDate": "2026-12-02",
-      "periodEnd": "2026-12-02",
-      "fetchedAt": "2026-12-04T01:14:26.865Z",
+      "value": -10.83431419212526,
+      "observationDate": "2026-12-04",
+      "periodEnd": "2026-12-04",
+      "fetchedAt": "2026-12-05T08:04:01.276Z",
       "status": "ok",
       "closePolicy": "Prior complete exchange-local day only; futures/DXY intentionally delayed to exclude unfinished sessions",
       "inputs": [
         {
-          "value": 3679.5,
-          "observationDate": "2026-12-02",
-          "fetchedAt": "2026-12-04T01:14:26.865Z",
+          "value": 3783.300048828125,
+          "observationDate": "2026-12-04",
+          "fetchedAt": "2026-12-05T08:04:01.276Z",
           "source": {
             "name": "Yahoo Finance GC=F front-month futures (not spot)",
             "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=2y&interval=1d"
           }
         },
         {
-          "value": 4220.7998046875,
-          "observationDate": "2025-12-02",
-          "fetchedAt": "2026-12-04T01:14:26.865Z",
+          "value": 4243,
+          "observationDate": "2025-12-04",
+          "fetchedAt": "2026-12-05T08:04:01.276Z",
           "source": {
             "name": "Yahoo Finance GC=F front-month futures (not spot)",
             "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=2y&interval=1d"
@@ -640,10 +640,10 @@
       },
       "kind": "proxy",
       "maxAgeDays": 7,
-      "value": 86.98999786376953,
-      "observationDate": "2026-12-02",
-      "periodEnd": "2026-12-02",
-      "fetchedAt": "2026-12-04T01:14:26.831Z",
+      "value": 83.1500015258789,
+      "observationDate": "2026-12-04",
+      "periodEnd": "2026-12-04",
+      "fetchedAt": "2026-12-05T08:04:01.319Z",
       "status": "ok",
       "closePolicy": "Prior complete exchange-local day only; futures/DXY intentionally delayed to exclude unfinished sessions"
     },
@@ -656,26 +656,26 @@
       },
       "kind": "derived",
       "maxAgeDays": 7,
-      "value": 48.34583691882788,
-      "observationDate": "2026-12-02",
-      "periodEnd": "2026-12-02",
-      "fetchedAt": "2026-12-04T01:14:26.831Z",
+      "value": 39.349763830147964,
+      "observationDate": "2026-12-04",
+      "periodEnd": "2026-12-04",
+      "fetchedAt": "2026-12-05T08:04:01.319Z",
       "status": "ok",
       "closePolicy": "Prior complete exchange-local day only; futures/DXY intentionally delayed to exclude unfinished sessions",
       "inputs": [
         {
-          "value": 86.98999786376953,
-          "observationDate": "2026-12-02",
-          "fetchedAt": "2026-12-04T01:14:26.831Z",
+          "value": 83.1500015258789,
+          "observationDate": "2026-12-04",
+          "fetchedAt": "2026-12-05T08:04:01.319Z",
           "source": {
             "name": "Yahoo Finance CL=F front-month futures (not spot)",
             "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?range=2y&interval=1d"
           }
         },
         {
-          "value": 58.63999938964844,
-          "observationDate": "2025-12-02",
-          "fetchedAt": "2026-12-04T01:14:26.831Z",
+          "value": 59.66999816894531,
+          "observationDate": "2025-12-04",
+          "fetchedAt": "2026-12-05T08:04:01.319Z",
           "source": {
             "name": "Yahoo Finance CL=F front-month futures (not spot)",
             "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?range=2y&interval=1d"
@@ -692,10 +692,10 @@
       },
       "kind": "observed",
       "maxAgeDays": 7,
-      "value": 58867.9921875,
-      "observationDate": "2026-12-02",
-      "periodEnd": "2026-12-02",
-      "fetchedAt": "2026-12-04T01:14:26.914Z",
+      "value": 45358.2890625,
+      "observationDate": "2026-12-04",
+      "periodEnd": "2026-12-04",
+      "fetchedAt": "2026-12-05T08:04:01.380Z",
       "status": "ok",
       "closePolicy": "Completed UTC days only; current BTC daily candle excluded"
     },
@@ -708,26 +708,26 @@
       },
       "kind": "derived",
       "maxAgeDays": 7,
-      "value": -35.5578967821808,
-      "observationDate": "2026-12-02",
-      "periodEnd": "2026-12-02",
-      "fetchedAt": "2026-12-04T01:14:26.914Z",
+      "value": -50.77329159052708,
+      "observationDate": "2026-12-04",
+      "periodEnd": "2026-12-04",
+      "fetchedAt": "2026-12-05T08:04:01.380Z",
       "status": "ok",
       "closePolicy": "Completed UTC days only; current BTC daily candle excluded",
       "inputs": [
         {
-          "value": 58867.9921875,
-          "observationDate": "2026-12-02",
-          "fetchedAt": "2026-12-04T01:14:26.914Z",
+          "value": 45358.2890625,
+          "observationDate": "2026-12-04",
+          "fetchedAt": "2026-12-05T08:04:01.380Z",
           "source": {
             "name": "Yahoo Finance BTC-USD",
             "url": "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=2y&interval=1d"
           }
         },
         {
-          "value": 91350.203125,
-          "observationDate": "2025-12-02",
-          "fetchedAt": "2026-12-04T01:14:26.914Z",
+          "value": 92141.625,
+          "observationDate": "2025-12-04",
+          "fetchedAt": "2026-12-05T08:04:01.380Z",
           "source": {
             "name": "Yahoo Finance BTC-USD",
             "url": "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=2y&interval=1d"
@@ -742,6 +742,10 @@
       "message": "Missing exact 12-month baseline: 2025-10-01"
     },
     {
+      "metric": "CAPE",
+      "message": "fetch failed"
+    },
+    {
       "metric": "PE_TTM",
       "message": "fetch failed"
     },
@@ -750,14 +754,10 @@
       "message": "fetch failed"
     },
     {
-      "metric": "CAPE",
-      "message": "fetch failed"
-    },
-    {
       "metric": "CONCENTRATION",
       "message": "No reliable dated machine-readable top-10 index weight source configured; no static assumption substituted"
     }
   ],
   "runStatus": "partial",
-  "lastSuccessfulAt": "2026-12-04T01:14:26.990Z"
+  "lastSuccessfulAt": "2026-12-05T08:04:01.380Z"
 }
