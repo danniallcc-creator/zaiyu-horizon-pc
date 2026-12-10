@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T11:42:47.605Z",
-  "lastSuccessfulAt": "2026-12-09T11:42:47.605Z",
+  "generatedAt": "2026-12-10T14:37:11.844Z",
+  "lastSuccessfulAt": "2026-12-10T14:37:11.844Z",
   "runStatus": "partial",
   "companies": [
     {
@@ -9,307 +9,12 @@
       "name": "英伟达",
       "role": "designer",
       "status": "partial",
-      "fetchedAt": "2026-12-09T11:42:47.605Z",
+      "fetchedAt": "2026-12-10T14:37:11.844Z",
       "source": {
         "name": "SEC Company Facts / company proxy",
         "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json"
       },
       "quarters": [
-        {
-          "start": "2024-07-29",
-          "end": "2024-10-27",
-          "filed": "2024-11-20",
-          "metrics": {
-            "revenue": {
-              "value": 35082000000,
-              "unit": "USD",
-              "currency": "USD",
-              "kind": "observed",
-              "scope": "company",
-              "status": "stale",
-              "source": {
-                "name": "SEC filed XBRL / company proxy",
-                "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/0001045810-24-000316-index.html"
-              },
-              "tag": "us-gaap:Revenues",
-              "period": {
-                "start": "2024-07-29",
-                "end": "2024-10-27"
-              },
-              "filed": "2024-11-20",
-              "accession": "0001045810-24-000316",
-              "fiscalYear": 2025
-            },
-            "costOfRevenue": {
-              "value": 8926000000,
-              "unit": "USD",
-              "currency": "USD",
-              "kind": "observed",
-              "scope": "company",
-              "status": "stale",
-              "source": {
-                "name": "SEC filed XBRL / company proxy",
-                "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/0001045810-24-000316-index.html"
-              },
-              "tag": "us-gaap:CostOfRevenue",
-              "period": {
-                "start": "2024-07-29",
-                "end": "2024-10-27"
-              },
-              "filed": "2024-11-20",
-              "accession": "0001045810-24-000316",
-              "fiscalYear": 2025
-            },
-            "grossMargin": {
-              "value": 74.55675275069837,
-              "unit": "%",
-              "currency": "USD",
-              "kind": "derived",
-              "scope": "company",
-              "status": "stale",
-              "source": {
-                "name": "SEC filed XBRL / company proxy",
-                "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/0001045810-24-000316-index.html"
-              },
-              "tag": "derived:(revenue-costOfRevenue)/revenue",
-              "period": {
-                "start": "2024-07-29",
-                "end": "2024-10-27"
-              },
-              "filed": "2024-11-20",
-              "accession": "0001045810-24-000316",
-              "fiscalYear": 2025,
-              "inputs": [
-                {
-                  "value": 35082000000,
-                  "start": "2024-07-29",
-                  "end": "2024-10-27",
-                  "filed": "2024-11-20",
-                  "accession": "0001045810-24-000316",
-                  "fiscalYear": 2025,
-                  "fiscalPeriod": "Q3",
-                  "form": "10-Q",
-                  "tag": "us-gaap:Revenues",
-                  "currency": "USD",
-                  "source": {
-                    "name": "SEC filed XBRL / company proxy",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/0001045810-24-000316-index.html"
-                  },
-                  "kind": "observed"
-                },
-                {
-                  "value": 8926000000,
-                  "start": "2024-07-29",
-                  "end": "2024-10-27",
-                  "filed": "2024-11-20",
-                  "accession": "0001045810-24-000316",
-                  "fiscalYear": 2025,
-                  "fiscalPeriod": "Q3",
-                  "form": "10-Q",
-                  "tag": "us-gaap:CostOfRevenue",
-                  "currency": "USD",
-                  "source": {
-                    "name": "SEC filed XBRL / company proxy",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/0001045810-24-000316-index.html"
-                  },
-                  "kind": "observed"
-                },
-                {
-                  "value": 26156000000,
-                  "start": "2024-07-29",
-                  "end": "2024-10-27",
-                  "filed": "2024-11-20",
-                  "accession": "0001045810-24-000316",
-                  "fiscalYear": 2025,
-                  "fiscalPeriod": "Q3",
-                  "form": "10-Q",
-                  "tag": "us-gaap:GrossProfit",
-                  "currency": "USD",
-                  "source": {
-                    "name": "SEC filed XBRL / company proxy",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/0001045810-24-000316-index.html"
-                  },
-                  "kind": "observed"
-                }
-              ]
-            },
-            "inventory": {
-              "value": 7654000000,
-              "unit": "USD",
-              "currency": "USD",
-              "kind": "observed",
-              "scope": "company",
-              "status": "stale",
-              "source": {
-                "name": "SEC filed XBRL / company proxy",
-                "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/0001045810-24-000316-index.html"
-              },
-              "tag": "us-gaap:InventoryNet",
-              "period": {
-                "start": "2024-10-27",
-                "end": "2024-10-27"
-              },
-              "filed": "2024-11-20",
-              "accession": "0001045810-24-000316",
-              "fiscalYear": 2025
-            },
-            "capex": {
-              "value": null,
-              "unit": "USD",
-              "currency": "USD",
-              "kind": "observed",
-              "scope": "company",
-              "status": "unavailable",
-              "source": {
-                "name": "SEC Company Facts / company proxy",
-                "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json"
-              },
-              "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment"
-            },
-            "operatingCashFlow": {
-              "value": 17627000000,
-              "unit": "USD",
-              "currency": "USD",
-              "kind": "derived",
-              "scope": "company",
-              "status": "stale",
-              "source": {
-                "name": "SEC filed XBRL / company proxy",
-                "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/0001045810-24-000316-index.html"
-              },
-              "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
-              "period": {
-                "start": "2024-07-29",
-                "end": "2024-10-27"
-              },
-              "filed": "2024-11-20",
-              "accession": "0001045810-24-000316",
-              "fiscalYear": 2025,
-              "inputs": [
-                {
-                  "value": 47460000000,
-                  "start": "2024-01-29",
-                  "end": "2024-10-27",
-                  "filed": "2024-11-20",
-                  "accession": "0001045810-24-000316",
-                  "fiscalYear": 2025,
-                  "fiscalPeriod": "Q3",
-                  "form": "10-Q",
-                  "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
-                  "currency": "USD",
-                  "source": {
-                    "name": "SEC filed XBRL / company proxy",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/0001045810-24-000316-index.html"
-                  }
-                },
-                {
-                  "value": 29833000000,
-                  "start": "2024-01-29",
-                  "end": "2024-07-28",
-                  "filed": "2024-08-28",
-                  "accession": "0001045810-24-000264",
-                  "fiscalYear": 2025,
-                  "fiscalPeriod": "Q2",
-                  "form": "10-Q",
-                  "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
-                  "currency": "USD",
-                  "source": {
-                    "name": "SEC filed XBRL / company proxy",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000264/0001045810-24-000264-index.html"
-                  }
-                },
-                {
-                  "value": 15345000000,
-                  "start": "2024-01-29",
-                  "end": "2024-04-28",
-                  "filed": "2024-05-29",
-                  "accession": "0001045810-24-000124",
-                  "fiscalYear": 2025,
-                  "fiscalPeriod": "Q1",
-                  "form": "10-Q",
-                  "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
-                  "currency": "USD",
-                  "source": {
-                    "name": "SEC filed XBRL / company proxy",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/0001045810-24-000124-index.html"
-                  }
-                }
-              ]
-            },
-            "capitalInvestmentIncludingIntangibles": {
-              "value": 813000000,
-              "unit": "USD",
-              "currency": "USD",
-              "kind": "derived",
-              "scope": "company",
-              "status": "stale",
-              "source": {
-                "name": "SEC filed XBRL / company proxy",
-                "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/0001045810-24-000316-index.html"
-              },
-              "tag": "us-gaap:PaymentsToAcquireProductiveAssets",
-              "period": {
-                "start": "2024-07-29",
-                "end": "2024-10-27"
-              },
-              "filed": "2024-11-20",
-              "accession": "0001045810-24-000316",
-              "fiscalYear": 2025,
-              "inputs": [
-                {
-                  "value": 2159000000,
-                  "start": "2024-01-29",
-                  "end": "2024-10-27",
-                  "filed": "2024-11-20",
-                  "accession": "0001045810-24-000316",
-                  "fiscalYear": 2025,
-                  "fiscalPeriod": "Q3",
-                  "form": "10-Q",
-                  "tag": "us-gaap:PaymentsToAcquireProductiveAssets",
-                  "currency": "USD",
-                  "source": {
-                    "name": "SEC filed XBRL / company proxy",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/0001045810-24-000316-index.html"
-                  }
-                },
-                {
-                  "value": 1346000000,
-                  "start": "2024-01-29",
-                  "end": "2024-07-28",
-                  "filed": "2024-08-28",
-                  "accession": "0001045810-24-000264",
-                  "fiscalYear": 2025,
-                  "fiscalPeriod": "Q2",
-                  "form": "10-Q",
-                  "tag": "us-gaap:PaymentsToAcquireProductiveAssets",
-                  "currency": "USD",
-                  "source": {
-                    "name": "SEC filed XBRL / company proxy",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000264/0001045810-24-000264-index.html"
-                  }
-                },
-                {
-                  "value": 369000000,
-                  "start": "2024-01-29",
-                  "end": "2024-04-28",
-                  "filed": "2024-05-29",
-                  "accession": "0001045810-24-000124",
-                  "fiscalYear": 2025,
-                  "fiscalPeriod": "Q1",
-                  "form": "10-Q",
-                  "tag": "us-gaap:PaymentsToAcquireProductiveAssets",
-                  "currency": "USD",
-                  "source": {
-                    "name": "SEC filed XBRL / company proxy",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000124/0001045810-24-000124-index.html"
-                  }
-                }
-              ]
-            }
-          },
-          "accession": "0001045810-24-000316",
-          "sourceBasis": "original_period_disclosure_not_automatically_restated"
-        },
         {
           "start": "2024-10-28",
           "end": "2025-01-26",
@@ -1505,7 +1210,6 @@
                   "form": "10-Q",
                   "tag": "us-gaap:Revenues",
                   "currency": "USD",
-                  "frame": "CY2025Q3",
                   "source": {
                     "name": "SEC filed XBRL / company proxy",
                     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html"
@@ -1523,7 +1227,6 @@
                   "form": "10-Q",
                   "tag": "us-gaap:CostOfRevenue",
                   "currency": "USD",
-                  "frame": "CY2025Q3",
                   "source": {
                     "name": "SEC filed XBRL / company proxy",
                     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html"
@@ -1541,7 +1244,6 @@
                   "form": "10-Q",
                   "tag": "us-gaap:GrossProfit",
                   "currency": "USD",
-                  "frame": "CY2025Q3",
                   "source": {
                     "name": "SEC filed XBRL / company proxy",
                     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html"
@@ -2863,6 +2565,306 @@
           },
           "accession": "0001045810-26-000075",
           "sourceBasis": "original_period_disclosure_not_automatically_restated"
+        },
+        {
+          "start": "2026-07-27",
+          "end": "2026-10-25",
+          "filed": "2026-12-09",
+          "metrics": {
+            "revenue": {
+              "value": 115844000000,
+              "unit": "USD",
+              "currency": "USD",
+              "kind": "observed",
+              "scope": "company",
+              "status": "ok",
+              "source": {
+                "name": "SEC filed XBRL / company proxy",
+                "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html"
+              },
+              "tag": "us-gaap:Revenues",
+              "period": {
+                "start": "2026-07-27",
+                "end": "2026-10-25"
+              },
+              "filed": "2026-12-09",
+              "accession": "0001045810-26-000101",
+              "fiscalYear": 2027
+            },
+            "costOfRevenue": {
+              "value": 29168000000,
+              "unit": "USD",
+              "currency": "USD",
+              "kind": "observed",
+              "scope": "company",
+              "status": "ok",
+              "source": {
+                "name": "SEC filed XBRL / company proxy",
+                "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html"
+              },
+              "tag": "us-gaap:CostOfRevenue",
+              "period": {
+                "start": "2026-07-27",
+                "end": "2026-10-25"
+              },
+              "filed": "2026-12-09",
+              "accession": "0001045810-26-000101",
+              "fiscalYear": 2027
+            },
+            "grossMargin": {
+              "value": 74.8213114188046,
+              "unit": "%",
+              "currency": "USD",
+              "kind": "derived",
+              "scope": "company",
+              "status": "ok",
+              "source": {
+                "name": "SEC filed XBRL / company proxy",
+                "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html"
+              },
+              "tag": "derived:(revenue-costOfRevenue)/revenue",
+              "period": {
+                "start": "2026-07-27",
+                "end": "2026-10-25"
+              },
+              "filed": "2026-12-09",
+              "accession": "0001045810-26-000101",
+              "fiscalYear": 2027,
+              "inputs": [
+                {
+                  "value": 115844000000,
+                  "start": "2026-07-27",
+                  "end": "2026-10-25",
+                  "filed": "2026-12-09",
+                  "accession": "0001045810-26-000101",
+                  "fiscalYear": 2027,
+                  "fiscalPeriod": "Q3",
+                  "form": "10-Q",
+                  "tag": "us-gaap:Revenues",
+                  "currency": "USD",
+                  "frame": "CY2026Q3",
+                  "source": {
+                    "name": "SEC filed XBRL / company proxy",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html"
+                  },
+                  "kind": "observed"
+                },
+                {
+                  "value": 29168000000,
+                  "start": "2026-07-27",
+                  "end": "2026-10-25",
+                  "filed": "2026-12-09",
+                  "accession": "0001045810-26-000101",
+                  "fiscalYear": 2027,
+                  "fiscalPeriod": "Q3",
+                  "form": "10-Q",
+                  "tag": "us-gaap:CostOfRevenue",
+                  "currency": "USD",
+                  "frame": "CY2026Q3",
+                  "source": {
+                    "name": "SEC filed XBRL / company proxy",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html"
+                  },
+                  "kind": "observed"
+                },
+                {
+                  "value": 86676000000,
+                  "start": "2026-07-27",
+                  "end": "2026-10-25",
+                  "filed": "2026-12-09",
+                  "accession": "0001045810-26-000101",
+                  "fiscalYear": 2027,
+                  "fiscalPeriod": "Q3",
+                  "form": "10-Q",
+                  "tag": "us-gaap:GrossProfit",
+                  "currency": "USD",
+                  "frame": "CY2026Q3",
+                  "source": {
+                    "name": "SEC filed XBRL / company proxy",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html"
+                  },
+                  "kind": "observed"
+                }
+              ]
+            },
+            "inventory": {
+              "value": 39724000000,
+              "unit": "USD",
+              "currency": "USD",
+              "kind": "observed",
+              "scope": "company",
+              "status": "ok",
+              "source": {
+                "name": "SEC filed XBRL / company proxy",
+                "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html"
+              },
+              "tag": "us-gaap:InventoryNet",
+              "period": {
+                "start": "2026-10-25",
+                "end": "2026-10-25"
+              },
+              "filed": "2026-12-09",
+              "accession": "0001045810-26-000101",
+              "fiscalYear": 2027
+            },
+            "capex": {
+              "value": null,
+              "unit": "USD",
+              "currency": "USD",
+              "kind": "observed",
+              "scope": "company",
+              "status": "unavailable",
+              "source": {
+                "name": "SEC Company Facts / company proxy",
+                "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json"
+              },
+              "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment"
+            },
+            "operatingCashFlow": {
+              "value": 48254000000,
+              "unit": "USD",
+              "currency": "USD",
+              "kind": "derived",
+              "scope": "company",
+              "status": "ok",
+              "source": {
+                "name": "SEC filed XBRL / company proxy",
+                "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html"
+              },
+              "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+              "period": {
+                "start": "2026-07-27",
+                "end": "2026-10-25"
+              },
+              "filed": "2026-12-09",
+              "accession": "0001045810-26-000101",
+              "fiscalYear": 2027,
+              "inputs": [
+                {
+                  "value": 122675000000,
+                  "start": "2026-01-26",
+                  "end": "2026-10-25",
+                  "filed": "2026-12-09",
+                  "accession": "0001045810-26-000101",
+                  "fiscalYear": 2027,
+                  "fiscalPeriod": "Q3",
+                  "form": "10-Q",
+                  "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+                  "currency": "USD",
+                  "source": {
+                    "name": "SEC filed XBRL / company proxy",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html"
+                  }
+                },
+                {
+                  "value": 74421000000,
+                  "start": "2026-01-26",
+                  "end": "2026-07-26",
+                  "filed": "2026-08-26",
+                  "accession": "0001045810-26-000075",
+                  "fiscalYear": 2027,
+                  "fiscalPeriod": "Q2",
+                  "form": "10-Q",
+                  "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+                  "currency": "USD",
+                  "source": {
+                    "name": "SEC filed XBRL / company proxy",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html"
+                  }
+                },
+                {
+                  "value": 50344000000,
+                  "start": "2026-01-26",
+                  "end": "2026-04-26",
+                  "filed": "2026-05-20",
+                  "accession": "0001045810-26-000052",
+                  "fiscalYear": 2027,
+                  "fiscalPeriod": "Q1",
+                  "form": "10-Q",
+                  "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+                  "currency": "USD",
+                  "frame": "CY2026Q1",
+                  "source": {
+                    "name": "SEC filed XBRL / company proxy",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/0001045810-26-000052-index.html"
+                  }
+                }
+              ]
+            },
+            "capitalInvestmentIncludingIntangibles": {
+              "value": 4422000000,
+              "unit": "USD",
+              "currency": "USD",
+              "kind": "derived",
+              "scope": "company",
+              "status": "ok",
+              "source": {
+                "name": "SEC filed XBRL / company proxy",
+                "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html"
+              },
+              "tag": "us-gaap:PaymentsToAcquireProductiveAssets",
+              "period": {
+                "start": "2026-07-27",
+                "end": "2026-10-25"
+              },
+              "filed": "2026-12-09",
+              "accession": "0001045810-26-000101",
+              "fiscalYear": 2027,
+              "inputs": [
+                {
+                  "value": 8856000000,
+                  "start": "2026-01-26",
+                  "end": "2026-10-25",
+                  "filed": "2026-12-09",
+                  "accession": "0001045810-26-000101",
+                  "fiscalYear": 2027,
+                  "fiscalPeriod": "Q3",
+                  "form": "10-Q",
+                  "tag": "us-gaap:PaymentsToAcquireProductiveAssets",
+                  "currency": "USD",
+                  "source": {
+                    "name": "SEC filed XBRL / company proxy",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html"
+                  }
+                },
+                {
+                  "value": 4434000000,
+                  "start": "2026-01-26",
+                  "end": "2026-07-26",
+                  "filed": "2026-08-26",
+                  "accession": "0001045810-26-000075",
+                  "fiscalYear": 2027,
+                  "fiscalPeriod": "Q2",
+                  "form": "10-Q",
+                  "tag": "us-gaap:PaymentsToAcquireProductiveAssets",
+                  "currency": "USD",
+                  "source": {
+                    "name": "SEC filed XBRL / company proxy",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html"
+                  }
+                },
+                {
+                  "value": 1757000000,
+                  "start": "2026-01-26",
+                  "end": "2026-04-26",
+                  "filed": "2026-05-20",
+                  "accession": "0001045810-26-000052",
+                  "fiscalYear": 2027,
+                  "fiscalPeriod": "Q1",
+                  "form": "10-Q",
+                  "tag": "us-gaap:PaymentsToAcquireProductiveAssets",
+                  "currency": "USD",
+                  "frame": "CY2026Q1",
+                  "source": {
+                    "name": "SEC filed XBRL / company proxy",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/0001045810-26-000052-index.html"
+                  }
+                }
+              ]
+            }
+          },
+          "accession": "0001045810-26-000101",
+          "sourceBasis": "original_period_disclosure_not_automatically_restated"
         }
       ],
       "crossCheck": {
@@ -2880,7 +2882,7 @@
       "name": "超威半导体（AMD）",
       "role": "designer",
       "status": "partial",
-      "fetchedAt": "2026-12-09T11:42:47.605Z",
+      "fetchedAt": "2026-12-10T14:37:11.844Z",
       "source": {
         "name": "SEC Company Facts / company proxy",
         "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000002488.json"
@@ -5649,7 +5651,7 @@
       "name": "台积电",
       "role": "foundry",
       "status": "stale",
-      "fetchedAt": "2026-12-09T11:42:47.605Z",
+      "fetchedAt": "2026-12-10T14:37:11.844Z",
       "source": {
         "name": "SEC Company Facts / company proxy",
         "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001046179.json"
@@ -5687,7 +5689,7 @@
       "name": "SK海力士",
       "role": "memory",
       "status": "unavailable",
-      "fetchedAt": "2026-12-09T11:42:47.605Z",
+      "fetchedAt": "2026-12-10T14:37:11.844Z",
       "source": {
         "name": "Official IR / disclosure only",
         "url": "https://news.skhynix.com/"
@@ -5730,7 +5732,7 @@
       "name": "美光",
       "role": "memory",
       "status": "partial",
-      "fetchedAt": "2026-12-09T11:42:47.605Z",
+      "fetchedAt": "2026-12-10T14:37:11.844Z",
       "source": {
         "name": "SEC Company Facts / company proxy",
         "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json"
@@ -8489,7 +8491,7 @@
       "name": "微软",
       "role": "buyer",
       "status": "partial",
-      "fetchedAt": "2026-12-09T11:42:47.605Z",
+      "fetchedAt": "2026-12-10T14:37:11.844Z",
       "source": {
         "name": "SEC Company Facts / company proxy",
         "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json"
@@ -10442,7 +10444,7 @@
       "name": "亚马逊",
       "role": "buyer",
       "status": "partial",
-      "fetchedAt": "2026-12-09T11:42:47.605Z",
+      "fetchedAt": "2026-12-10T14:37:11.844Z",
       "source": {
         "name": "SEC Company Facts / company proxy",
         "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json"
@@ -12700,7 +12702,7 @@
       "name": "谷歌",
       "role": "buyer",
       "status": "partial",
-      "fetchedAt": "2026-12-09T11:42:47.605Z",
+      "fetchedAt": "2026-12-10T14:37:11.844Z",
       "source": {
         "name": "SEC Company Facts / company proxy",
         "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json"
@@ -14849,7 +14851,7 @@
       "name": "Meta",
       "role": "buyer",
       "status": "partial",
-      "fetchedAt": "2026-12-09T11:42:47.605Z",
+      "fetchedAt": "2026-12-10T14:37:11.844Z",
       "source": {
         "name": "SEC Company Facts / company proxy",
         "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json"
