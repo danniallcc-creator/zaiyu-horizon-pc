@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T14:56:10.182Z",
-  "lastSuccessfulAt": "2026-12-12T14:56:10.182Z",
+  "generatedAt": "2026-12-13T13:37:44.603Z",
+  "lastSuccessfulAt": "2026-12-13T13:37:44.603Z",
   "runStatus": "partial",
   "companies": [
     {
@@ -9,7 +9,7 @@
       "name": "英伟达",
       "role": "designer",
       "status": "partial",
-      "fetchedAt": "2026-12-12T14:56:10.182Z",
+      "fetchedAt": "2026-12-13T13:37:44.603Z",
       "source": {
         "name": "SEC Company Facts / company proxy",
         "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json"
@@ -2882,7 +2882,7 @@
       "name": "超威半导体（AMD）",
       "role": "designer",
       "status": "partial",
-      "fetchedAt": "2026-12-12T14:56:10.182Z",
+      "fetchedAt": "2026-12-13T13:37:44.603Z",
       "source": {
         "name": "SEC Company Facts / company proxy",
         "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000002488.json"
@@ -5651,7 +5651,7 @@
       "name": "台积电",
       "role": "foundry",
       "status": "stale",
-      "fetchedAt": "2026-12-12T14:56:10.182Z",
+      "fetchedAt": "2026-12-13T13:37:44.603Z",
       "source": {
         "name": "SEC Company Facts / company proxy",
         "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001046179.json"
@@ -5689,7 +5689,7 @@
       "name": "SK海力士",
       "role": "memory",
       "status": "unavailable",
-      "fetchedAt": "2026-12-12T14:56:10.182Z",
+      "fetchedAt": "2026-12-13T13:37:44.603Z",
       "source": {
         "name": "Official IR / disclosure only",
         "url": "https://news.skhynix.com/"
@@ -5701,6 +5701,14 @@
       },
       "reason": "集团as-reported财务仅为company proxy，非AI收入、订单或归因毛利；未披露不等于零。 官方IR缺少支持严格日期/口径验证的机器季度指标；链接保留供人工核验。 新闻仅为disclosure待人工核验；不抽取财务、不regex计分。",
       "disclosures": [
+        {
+          "publishedAt": "2026-12-12T23:30:00Z",
+          "source": {
+            "name": "SK hynix official newsroom / disclosure待人工核验",
+            "url": "https://news.skhynix.com/en/gsa-awards-2026-winner/"
+          },
+          "title": "SK hynix Wins Major Honor at GSA Awards for Second Consecutive Year"
+        },
         {
           "publishedAt": "2026-10-28T00:01:48Z",
           "source": {
@@ -5716,14 +5724,6 @@
             "url": "https://news.skhynix.com/en/q3-2026-business-results/"
           },
           "title": "SK hynix Announces 3Q26 Financial Results"
-        },
-        {
-          "publishedAt": "2026-10-21T00:59:02Z",
-          "source": {
-            "name": "SK hynix official newsroom / disclosure待人工核验",
-            "url": "https://news.skhynix.com/en/q3-2026-earnings-conference-call-invitation/"
-          },
-          "title": "Q3 2026 Earnings Conference Call Invitation"
         }
       ]
     },
@@ -5732,7 +5732,7 @@
       "name": "美光",
       "role": "memory",
       "status": "partial",
-      "fetchedAt": "2026-12-12T14:56:10.182Z",
+      "fetchedAt": "2026-12-13T13:37:44.603Z",
       "source": {
         "name": "SEC Company Facts / company proxy",
         "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json"
@@ -8491,7 +8491,7 @@
       "name": "微软",
       "role": "buyer",
       "status": "partial",
-      "fetchedAt": "2026-12-12T14:56:10.182Z",
+      "fetchedAt": "2026-12-13T13:37:44.603Z",
       "source": {
         "name": "SEC Company Facts / company proxy",
         "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json"
@@ -10444,7 +10444,7 @@
       "name": "亚马逊",
       "role": "buyer",
       "status": "partial",
-      "fetchedAt": "2026-12-12T14:56:10.182Z",
+      "fetchedAt": "2026-12-13T13:37:44.603Z",
       "source": {
         "name": "SEC Company Facts / company proxy",
         "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json"
@@ -12702,7 +12702,7 @@
       "name": "谷歌",
       "role": "buyer",
       "status": "partial",
-      "fetchedAt": "2026-12-12T14:56:10.182Z",
+      "fetchedAt": "2026-12-13T13:37:44.603Z",
       "source": {
         "name": "SEC Company Facts / company proxy",
         "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json"
@@ -14851,7 +14851,7 @@
       "name": "Meta",
       "role": "buyer",
       "status": "partial",
-      "fetchedAt": "2026-12-12T14:56:10.182Z",
+      "fetchedAt": "2026-12-13T13:37:44.603Z",
       "source": {
         "name": "SEC Company Facts / company proxy",
         "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json"
